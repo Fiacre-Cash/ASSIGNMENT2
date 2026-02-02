@@ -48,6 +48,17 @@
                     <warName>servlet-assignments</warName>
                 </configuration>
             </plugin>
+            <plugin>
+                <groupId>org.eclipse.jetty</groupId>
+                <artifactId>jetty-maven-plugin</artifactId>
+                <version>10.0.15</version>
+                <configuration>
+                    <webApp>
+                        <contextPath>/servlet-assignments</contextPath>
+                    </webApp>
+                    <scanIntervalSeconds>10</scanIntervalSeconds>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
 </project>
