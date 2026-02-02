@@ -7,10 +7,7 @@ import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.io.PrintWriter;
 
-/**
- * Assignment 1: Login Servlet
- * Handles login form submission and validates password strength
- */
+// Login Servlet for Assignment 1
 public class LoginServlet extends HttpServlet {
 
     @Override

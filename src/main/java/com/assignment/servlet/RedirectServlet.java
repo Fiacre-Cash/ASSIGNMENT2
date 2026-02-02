@@ -7,10 +7,7 @@ import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.io.PrintWriter;
 
-/**
- * Assignment 2: Redirect Servlet
- * Handles redirect requests to Google with search query
- */
+// Redirect Servlet for Assignment 2
 public class RedirectServlet extends HttpServlet {
 
     @Override
